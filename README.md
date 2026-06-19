@@ -107,6 +107,7 @@ Claude 技能是可自定义的工作流，用于教导 Claude 如何根据您�
 - [Domain Name Brainstormer](./domain-name-brainstormer/) - 生成创意域名想法并检查多个顶级域名（包括 .com、.io、.dev 和 .ai 后缀）的可用性。
 - [Internal Comms](./internal-comms/) - 帮助编写内部沟通，包括第三方更新、公司通讯、常见问题解答、状态报告和项目更新，使用公司特定的格式。
 - [Lead Research Assistant](./lead-research-assistant/) - 通过分析您的产品、搜索目标公司并提供可操作的外展策略，识别并确定高质量潜在客户。
+- [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads; connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP. *MIT, ~2.9k stars*
 
 ### 沟通与写作
 
